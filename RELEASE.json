@@ -1,6 +1,30 @@
 {
   "android": null,
-  "desktop": null,
+  "desktop": {
+    "version": "1.3.4",
+    "build": 9,
+    "name": "UI Desktop 1.3.4",
+    "windows": {
+      "x64": {
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.4/UI-windows-x64.zip",
+        "sha256": "5b5dfa91e433c1d4b29018d7095bca326e38be47449cc308e5856c2243431d1d"
+      },
+      "arm64": {
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.4/UI-windows-arm64.zip",
+        "sha256": "316852984c58e73d7ffae394b7c6748b2d07e69344afd41172f5fca681d3a534"
+      }
+    },
+    "linux": {
+      "x64": {
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.4/UI-linux-x64.tar.gz",
+        "sha256": "7e2bd383d361b642e41edf14eff4e654dac1f1e842c450999afec6cfb1516b5b"
+      },
+      "arm64": {
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.4/UI-linux-arm64.tar.gz",
+        "sha256": "0e0b74fe45a14253fbcdfb1566be05871eb8321d50f8c158c433c69eaa570dad"
+      }
+    }
+  },
   "ios": {
     "version": null,
     "appStore": null
