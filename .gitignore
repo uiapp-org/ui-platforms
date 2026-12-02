@@ -1,2 +1,11 @@
 out/
 .DS_Store
+# Ключи сюда не попадают ни при каких условиях: в этом репозитории только README, RELEASE.json и скрипт
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*_deploy
+*_deploy.pub
+secrets/
