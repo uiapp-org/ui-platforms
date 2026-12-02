@@ -38,6 +38,10 @@ OUT = HERE / 'out'
 MANIFEST = HERE / 'RELEASE.json'
 PACKAGE = 'info.uiapp'
 PLACEHOLDER = 'OWNER/REPO'
+# Тексты на GitHub — по-английски, как у INCY; русская документация — README.ru.md.
+DESCRIPTION = ('UI — a one-button client for Xray subscriptions. Downloads for Android, Android TV, Windows and Linux; '
+               'iPhone and Mac coming soon. Builds and release info only, no source code.')
+LATEST_NOTES = 'Permanent links to the current files for every platform. Version numbers are in the separate releases.'
 
 # Имена файлов в выпуске — постоянные: по ним работают ссылки README, Obtainium и обновление внутри приложения.
 ANDROID_FILES = {
@@ -161,8 +165,8 @@ def publish(repo, tag, title, notes, folder, files):
     run('gh', 'release', 'create', tag, '--repo', repo, '--title', title, '--notes', notes, *assets)
     # Постоянный выпуск latest: те же файлы, ссылки README не меняются от версии к версии.
     if not gh_release_exists(repo, 'latest'):
-        run('gh', 'release', 'create', 'latest', '--repo', repo, '--title', 'Последняя версия',
-            '--notes', 'Постоянные ссылки на текущие файлы всех систем. Номера версий — в отдельных выпусках.', '--latest=false')
+        run('gh', 'release', 'create', 'latest', '--repo', repo, '--title', 'Latest files',
+            '--notes', LATEST_NOTES, '--latest=false')
     combined = OUT / 'latest-SHA256SUMS'
     previous = subprocess.run(['gh', 'release', 'download', 'latest', '--repo', repo, '--pattern', 'SHA256SUMS', '--output', str(combined), '--clobber'],
                               cwd=HERE, capture_output=True, text=True)
@@ -184,7 +188,7 @@ def publish(repo, tag, title, notes, folder, files):
 def commit_manifest(message):
     if not (HERE / '.git').exists():
         fail('здесь ещё нет git-репозитория — сначала scripts/release.py init --repo НИК/ИМЯ --publish')
-    run('git', 'add', 'RELEASE.json', 'README.md')
+    run('git', 'add', 'RELEASE.json', 'README.md', 'README.ru.md')
     # UI_COMMIT_TRAILER — необязательная последняя строка сообщения коммита (например, соавтор).
     trailer = os.environ.get('UI_COMMIT_TRAILER', '').strip()
     run('git', 'commit', '-m', message + (f'\n\n{trailer}' if trailer else ''))
@@ -210,7 +214,7 @@ def cmd_init(args):
     run('git', 'commit', '-m', 'Выпуски UI')
     run('gh', 'repo', 'create', args.repo, '--public', '--source', '.', '--push', '--homepage', 'https://uiapp.org',
         '--disable-issues', '--disable-wiki',
-        '--description', 'UI — скачать для Android, Android TV, Windows и Linux; iPhone и Mac — скоро. Только сборки и сведения о выпусках.')
+        '--description', DESCRIPTION)
     print(f'Готово: https://github.com/{args.repo}')
 
 
@@ -230,15 +234,15 @@ def cmd_platform(args, platform):
         entry.update(name=f'UI Android {args.version}', download=f'{base}/UI.apk', sha256=sums['UI.apk'],
                      files={n: {'url': f'{base}/{n}', 'sha256': sums[n]} for n in files})
         title = f'Android v{args.version}'
-        notes = (f'UI для Android и Android TV {args.version}.\n\n`UI.apk` подходит всем устройствам; `UI-armeabi-v7a.apk` — '
-                 'телевизоры и старые приставки. Контрольные суммы — в `SHA256SUMS`.')
+        notes = (f'UI for Android and Android TV {args.version}.\n\n`UI.apk` works on every device; `UI-armeabi-v7a.apk` is for TVs '
+                 'and older set-top boxes. Checksums are in `SHA256SUMS`.')
     else:
         pick = lambda n: {'url': f'{base}/{n}', 'sha256': sums[n]}
         entry.update(name=f'UI Desktop {args.version}',
                      windows={'x64': pick('UI-windows-x64.zip'), 'arm64': pick('UI-windows-arm64.zip')},
                      linux={'x64': pick('UI-linux-x64.tar.gz'), 'arm64': pick('UI-linux-arm64.tar.gz')})
         title = f'Desktop v{args.version}'
-        notes = f'UI для Windows и Linux {args.version}. Контрольные суммы — в `SHA256SUMS`.'
+        notes = f'UI for Windows and Linux {args.version}. Checksums are in `SHA256SUMS`.'
     print(f'Подготовлено в {folder}:')
     for name, digest in sums.items():
         print(f'  {name}  {digest}')
