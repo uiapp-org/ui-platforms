@@ -149,7 +149,7 @@ def check_apk(path, version, build):
     env = dict(os.environ, JAVA_HOME=str(TOOLCHAIN / 'jdk'))
     certs = run(str(apksigner), 'verify', '--print-certs', str(path), capture=True, env=env)
     if 'CN=Android Debug' in certs:
-        fail(f'{path.name}: подписан отладочным ключом. Нужен постоянный ключ выпуска — см. RELEASING.md, «Ключ подписи Android»')
+        fail(f'{path.name}: подписан отладочным ключом. Нужен постоянный ключ выпуска — см. publish/RELEASING.md, «Ключ подписи Android»')
     return certs
 
 
@@ -199,12 +199,12 @@ def cmd_init(args):
     if not re.fullmatch(r'[\w.-]+/[\w.-]+', args.repo or ''):
         fail('укажите --repo в виде НИК/ИМЯ')
     owner = args.repo.split('/')[0]
-    for name in ['README.md', 'obtainium.json', 'RELEASING.md']:
+    for name in ['README.md', 'README.ru.md', 'obtainium.json']:
         path = HERE / name
         text = path.read_text(encoding='utf-8')
         text = text.replace(PLACEHOLDER, args.repo).replace('"author": "OWNER"', f'"author": "{owner}"')
         path.write_text(text, encoding='utf-8')
-    print(f'Адрес {args.repo} подставлен в README.md, obtainium.json и RELEASING.md.')
+    print(f'Адрес {args.repo} подставлен в README.md, README.ru.md и obtainium.json.')
     if not args.publish:
         print('Репозиторий на GitHub не создан: добавьте --publish, когда будете готовы.')
         return
