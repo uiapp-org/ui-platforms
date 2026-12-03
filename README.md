@@ -84,9 +84,11 @@ Android version is signed with the same key, so a new version installs over the 
 | | Phones and TV | Desktop |
 |:--|:-:|:-:|
 | **Subscriptions** — by link, from the clipboard in one tap, by QR code, or with your provider's “Connect” button; they refresh by themselves | ✅ | ✅ |
+| **Your own servers** — paste a single server link (`vless://`, `vmess://`, `trojan://`, `ss://`, `hysteria2://`, `wireguard://`, `socks://`), several links or a ready Xray config; they go to the “My servers” group | ✅ | ✅ |
+| **Real latency** — measured through each server from your device, so a server that accepts connections but passes no traffic shows “no response” | ✅ | ✅ |
 | **Fastest server** — the app measures latency and connects to the best one | ✅ | ✅ |
 | **Automatic failover** to a working server when the current one stops passing traffic | ✅ | ✅ |
-| **Routing profiles** — what goes direct, what goes through the server, what is blocked (Happ and INCY format) | ✅ | ✅ |
+| **Routing profiles** — what goes direct, what goes through the server, what is blocked | ✅ | ✅ |
 | **Ready-made Xray configs** from the subscription, including balancers | ✅ | ✅ |
 | **Fragmentation, noise, mux and DNS choice** | ✅ | ✅ |
 | **Per-app routing** — choose which apps go through the server | Android | ✅ |

@@ -254,7 +254,7 @@ def cmd_platform(args, platform):
     publish(repo, tag, title, notes, folder, list(files))
     manifest[platform] = entry
     save_manifest(manifest)
-    commit_manifest(f'{title}: ссылки и контрольные суммы')
+    commit_manifest(f'{title}: links and checksums')
     print(f'Опубликовано: https://github.com/{repo}/releases/tag/{tag}')
 
 

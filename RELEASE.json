@@ -1,26 +1,26 @@
 {
   "android": {
-    "version": "1.3.5",
-    "build": 10,
-    "name": "UI Android 1.3.5",
-    "download": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.5/UI.apk",
-    "sha256": "2da351a52ca4189092b40a26bb6eb669a7e709fd0d7c1f2378bda24c32a62d11",
+    "version": "1.3.6",
+    "build": 11,
+    "name": "UI Android 1.3.6",
+    "download": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.6/UI.apk",
+    "sha256": "0cfe38d6f842abf0e6ef83b3c44b6f9cc3e1438804674419275de2b45e21d45f",
     "files": {
       "UI.apk": {
-        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.5/UI.apk",
-        "sha256": "2da351a52ca4189092b40a26bb6eb669a7e709fd0d7c1f2378bda24c32a62d11"
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.6/UI.apk",
+        "sha256": "0cfe38d6f842abf0e6ef83b3c44b6f9cc3e1438804674419275de2b45e21d45f"
       },
       "UI-arm64-v8a.apk": {
-        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.5/UI-arm64-v8a.apk",
-        "sha256": "d54dfb0c4f78c12f66fbbd78975e00e78f69b05d655753f71fcf85fc50fee4b7"
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.6/UI-arm64-v8a.apk",
+        "sha256": "54ad1199b34f058e5cfd3b77e8d88afa2611b49588a5513ffc60ef75ca858d7c"
       },
       "UI-armeabi-v7a.apk": {
-        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.5/UI-armeabi-v7a.apk",
-        "sha256": "65817ba506526123b95f5b48b4ae21741f67c5eb332ab35376a7c1239336e6f2"
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.6/UI-armeabi-v7a.apk",
+        "sha256": "52340a4d4bcbc733918731852d17065e557c5102cf61eafd415526cd3570d344"
       },
       "UI-x86_64.apk": {
-        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.5/UI-x86_64.apk",
-        "sha256": "7edd9235df9470311ffd18497880065f67b9920cb2d3381999fc47c6395c0571"
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/android-v1.3.6/UI-x86_64.apk",
+        "sha256": "3289f5a15ab32606de88632422740cb8def96ed30d3b86df455def6a4eefaebe"
       }
     }
   },
