@@ -13,7 +13,7 @@
   <a href="https://uiapp.org/"><img src="https://img.shields.io/badge/Сайт-uiapp.org-ff6a00?style=flat-square" alt="Сайт"></a>
   <a href="https://uiapp.org/help/"><img src="https://img.shields.io/badge/Справка-как_пользоваться-2a2928?style=flat-square" alt="Справка"></a>
   <a href="https://uiapp.org/help/#report-problem"><img src="https://img.shields.io/badge/Сообщить_о_проблеме-из_приложения-2a2928?style=flat-square" alt="Сообщить о проблеме"></a>
-  <a href="https://uiapp.org/docs/"><img src="https://img.shields.io/badge/Провайдерам-документация-2a2928?style=flat-square" alt="Провайдерам"></a>
+  <a href="https://ui-panel.org/docs/"><img src="https://img.shields.io/badge/Провайдерам-документация-2a2928?style=flat-square" alt="Провайдерам"></a>
   <img src="https://img.shields.io/badge/App_Store-готовится-555555?style=flat-square" alt="App Store — готовится">
 </p>
 
@@ -100,7 +100,7 @@ UI не продаёт подписки и не связан ни с одним 
 ## Сервисам
 
 Сервис может оформить приложение под себя: логотип рядом с названием подписки, свой цвет, объявления,
-напоминания о продлении и уведомления пользователям. Подробно — в [документации для провайдеров](https://uiapp.org/docs/),
+напоминания о продлении и уведомления пользователям. Подробно — в [документации для провайдеров](https://ui-panel.org/docs/),
 тарифы и кабинет — там же.
 
 ## Проблемы и предложения

@@ -13,7 +13,7 @@ A client for Xray subscriptions and configs on iPhone, iPad, Mac, Android, Andro
   <a href="https://uiapp.org/"><img src="https://img.shields.io/badge/Website-uiapp.org-ff6a00?style=flat-square" alt="Website"></a>
   <a href="https://uiapp.org/help/"><img src="https://img.shields.io/badge/Help-how_to_use-2a2928?style=flat-square" alt="Help"></a>
   <a href="https://uiapp.org/help/#report-problem"><img src="https://img.shields.io/badge/Report_a_problem-in_the_app-2a2928?style=flat-square" alt="Report a problem"></a>
-  <a href="https://uiapp.org/docs/"><img src="https://img.shields.io/badge/Providers-documentation-2a2928?style=flat-square" alt="For providers"></a>
+  <a href="https://ui-panel.org/docs/"><img src="https://img.shields.io/badge/Providers-documentation-2a2928?style=flat-square" alt="For providers"></a>
   <img src="https://img.shields.io/badge/App_Store-coming_soon-555555?style=flat-square" alt="App Store — coming soon">
 </p>
 
@@ -103,7 +103,7 @@ and ready-made Xray JSON configs. The core is Xray.
 
 A provider can make the app look like their own: their logo next to the subscription name, their color,
 announcements, renewal reminders and notifications to their users. See the
-[provider documentation](https://uiapp.org/docs/) (in Russian) — plans and the provider account are there as well.
+[provider documentation](https://ui-panel.org/docs/) (in Russian) — plans and the provider account are there as well.
 
 ## Problems and suggestions
 
