@@ -36,7 +36,7 @@ DIST = PROJECT / 'apps' / 'dist'
 TOOLCHAIN = PROJECT / 'apps' / '.toolchain'
 OUT = HERE / 'out'
 MANIFEST = HERE / 'RELEASE.json'
-PACKAGE = 'info.uiapp'
+PACKAGE = 'org.uiapp.ui'
 PLACEHOLDER = 'OWNER/REPO'
 # Тексты на GitHub — по-английски, как у INCY; русская документация — README.ru.md.
 DESCRIPTION = ('UI — a one-button client for Xray subscriptions. Downloads for Android, Android TV, Windows and Linux; '
@@ -188,7 +188,7 @@ def publish(repo, tag, title, notes, folder, files):
 def commit_manifest(message):
     if not (HERE / '.git').exists():
         fail('здесь ещё нет git-репозитория — сначала scripts/release.py init --repo НИК/ИМЯ --publish')
-    run('git', 'add', 'RELEASE.json', 'README.md', 'README.ru.md')
+    run('git', 'add', 'RELEASE.json', 'README.md', 'README.ru.md', 'obtainium.json', 'scripts')
     # UI_COMMIT_TRAILER — необязательная последняя строка сообщения коммита (например, соавтор).
     trailer = os.environ.get('UI_COMMIT_TRAILER', '').strip()
     run('git', 'commit', '-m', message + (f'\n\n{trailer}' if trailer else ''))
@@ -243,6 +243,8 @@ def cmd_platform(args, platform):
                      linux={'x64': pick('UI-linux-x64.tar.gz'), 'arm64': pick('UI-linux-arm64.tar.gz')})
         title = f'Desktop v{args.version}'
         notes = f'UI for Windows and Linux {args.version}. Checksums are in `SHA256SUMS`.'
+    if args.note:
+        notes = args.note.strip() + '\n\n' + notes
     print(f'Подготовлено в {folder}:')
     for name, digest in sums.items():
         print(f'  {name}  {digest}')
@@ -262,6 +264,7 @@ def main():
     parser.add_argument('--repo', help='НИК/ИМЯ репозитория на GitHub')
     parser.add_argument('--version', help='версия, например 1.3.3')
     parser.add_argument('--build', type=int, help='номер сборки (versionCode у Android)')
+    parser.add_argument('--note', help='абзац в начале описания выпуска (по-английски), например о смене пакета')
     parser.add_argument('--publish', action='store_true', help='действительно опубликовать на GitHub')
     args = parser.parse_args()
     if args.command == 'init':
