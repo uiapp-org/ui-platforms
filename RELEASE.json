@@ -25,27 +25,27 @@
     }
   },
   "desktop": {
-    "version": "1.3.7",
-    "build": 12,
-    "name": "UI Desktop 1.3.7",
+    "version": "1.3.8",
+    "build": 14,
+    "name": "UI Desktop 1.3.8",
     "windows": {
       "x64": {
-        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.7/UI-windows-x64.zip",
-        "sha256": "2b93018b0ff66e904e92936b7ebe05ac4eee7d45ea02b72059c7b35e59212d8e"
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.8/UI-windows-x64.zip",
+        "sha256": "c365ec341bcc17d32153c8ed5ebbf865c61e6abe6dbbca4a3d6666f1b95af01c"
       },
       "arm64": {
-        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.7/UI-windows-arm64.zip",
-        "sha256": "21b8c6afe51f059274a8886da6c4a26e8a8e228d74a94d6e2f4df12cddbdf647"
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.8/UI-windows-arm64.zip",
+        "sha256": "f760e9d6b2eca378e4ab8b3e61ee898cd09594f7eb94ccaada96e1cb57be7ce2"
       }
     },
     "linux": {
       "x64": {
-        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.7/UI-linux-x64.tar.gz",
-        "sha256": "2d192e4d4ca750fe8989d3836df37c7bb99719c99d95d2ff024c178cbb5bffbd"
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.8/UI-linux-x64.tar.gz",
+        "sha256": "c3bb51c1927800ebfb5e284a6984d2343755d9295ea2418a918b45b5bdf0ceac"
       },
       "arm64": {
-        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.7/UI-linux-arm64.tar.gz",
-        "sha256": "45fb3f3e9fdebd6ce7aeea44eb576ab1b89db72d126d17e1759f267031f5a310"
+        "url": "https://github.com/uiapp-org/ui-platforms/releases/download/desktop-v1.3.8/UI-linux-arm64.tar.gz",
+        "sha256": "e58151703f1796ecbd57b0b8ffc0b9afdb265f10b6c66488649cfacaf4e77093"
       }
     }
   },
